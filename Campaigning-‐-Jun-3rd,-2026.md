@@ -1,5 +1,3 @@
-# June 3rd
-
 Upon establishing GitHub as a connector between the two devices, it has been quick and easy to make changes. However, we have yet to run a full campaign.
 
 There are issues with test_processing separating the files wrong -- probably because the timestamp separation wasn't working with a 40s NIPS bath time. I have come to realize that the code in this section of processing is not reliable, and depends heavily on the parameters set -- we need to be assured that it can handle any test case.
