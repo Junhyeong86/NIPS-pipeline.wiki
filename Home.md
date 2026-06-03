@@ -1,4 +1,9 @@
 Welcome to the NIPS-pipeline wiki! 
+
 Created by: Rishana Senthan
 
-I love structure, so here's a GitHub wiki about it! This should have the timeline of every part of this project, starting from when I get the other computer connected. We're going through some heavy integration setup and hopefully campaigning works out by today (Jun 2) or tomorrow! 
+I love structure, so here's a GitHub wiki about it! This should have the timeline of every part of this project, starting from when I get the other computer connected. 
+
+> NOTE:This is NOT a professional wiki -- more so a log of what has been done so far, my plans for the future of this repo, and more, but at the moment it **is** just me, so this wiki represents more of a personal structuring mechanism. 
+
+If this does end up helping anyone in the future, welcome aboard!
