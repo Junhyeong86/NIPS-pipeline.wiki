@@ -8,4 +8,10 @@ There are issues with test_processing separating the files wrong -- probably bec
 * A more robust test_processing with better error messages
 * Implementing edge cases
 * Differentiating testing runs from 'real' runs
-* Hopefully, having a full campaign done! A tall ask, but I'm optimistic!
+* Hopefully, having a full campaign done! A tall ask, but I'm optimistic
+
+
+***
+
+### Update - CI Workflow Establish
+I successfully made the workflow! Since someone needed the knife (for two hours!) I've been sitting around here with nothing to do so I implemented some fake data sets and set up a CI in which it just checks that all the naming is right, everything is called, then requirements to do a smoke test which is just for processing_29, and then to run full tests GIVEN processing_29 changed (something I may need to change because run_tests takes on average 7-10 minutes to complete and sometimes may not even be needed. For now, though, this works!
