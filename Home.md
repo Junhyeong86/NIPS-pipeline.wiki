@@ -6,4 +6,4 @@ I love structure, so here's a GitHub wiki about it! This should have the timelin
 
 > NOTE:This is NOT a professional wiki -- more so a log of what has been done so far, my plans for the future of this repo, and more, but at the moment it **is** just me, so this wiki represents more of a personal structuring mechanism. 
 
-If this does end up helping anyone in the future, welcome aboard!
+If this does end up helping anyone in the future, welcome aboard! I'm glad you find this wiki (and/or the repo) helpful or at least informative.
