@@ -36,6 +36,9 @@ It turned out to really help! At first, there were some issues with the CI workf
 
 11 workflow pushes and an hour later, all tests cleared, and the campaign... worked! The LLM ran, it suggested the next experiment, and url.run_test() was called again!
 
+<img width="655" height="329" alt="image" src="https://github.com/user-attachments/assets/ef5fd392-9086-4de7-8fd9-9bddfb488d95" />
+
+
 ***
 
 What I took away from all this is that having a CI workflow really cut down time and effort in making sure hours wouldn't be wasted on fixing minor issues.
