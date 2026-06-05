@@ -3,9 +3,10 @@ Now that we know that the code works well, we need to find out what exactly is w
 
 
 ## Update - everything broke
+The Ethernet went down and we're getting a tech support person coming in who knows how long, so we won't be getting to look at those print statements anytime soon. On the bright side, I can spend the time enhancing the repo and learning the hardware code since I backed everything up to GitHub when I made it, two days before the crash because I thought that the files from the Jupyter server were a localhost rather than from the OpenTrons itself. What's done is done, and we're just going to have to make the best out of what we have, and for me that means taking a good hard look at structure, testing, and edge case handling in this pipeline...
 
 ## Jun 5th
-This is more of a quick update than anything so I didn't want to put it in a page, but the folder structure was SO MESSY, and the tests versus the actual code versus the plots were all too annoying. So on top of working on ([Issue #7](https://github.com/Risho11/NIPS-pipeline/issues/7)), I made everything into subfolders and created a new CI test that actually checks if the paths point to something non-existent or whether an import requires the file to be in the same folder! To find all of these imports/file/path related lines in the code, use the find tool and type in `<<<` as all of these (at least all that I've been able to flag so far) have a comment marker `# <<< PATH >>>` or `# <<< IMPORT >>>`, etc.
+This is more of a quick update than anything so I didn't want to put it in a page, but the folder structure was SO MESSY, and the tests versus the actual code versus the plots were all too annoying. So on top of working on [Issue #7](https://github.com/Risho11/NIPS-pipeline/issues/7), I made everything into subfolders and created a new CI test that actually checks if the paths point to something non-existent or whether an import requires the file to be in the same folder! To find all of these imports/file/path related lines in the code, use the find tool and type in `<<<` as all of these (at least all that I've been able to flag so far) have a comment marker `# <<< PATH >>>` or `# <<< IMPORT >>>`, etc.
 
 **Quick Updates:**
 * I made sure `processing.py` doesn't crash whenever the data is just really bad 
