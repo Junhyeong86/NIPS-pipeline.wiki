@@ -12,8 +12,16 @@ This is more of a quick update than anything so I didn't want to put it in a pag
 * I made sure `processing.py` doesn't crash whenever the data is just really bad 
 > Note: I do still need to implement a data checker function AND somehow have it still show on the CV plot but not actually be calculated alongside the CV, though that is another hurdle that I've just barely patched up for now
 * Added column for LLM suggestion output in the llm csv
-* Placed all (manual) testing files into a separate folder, `TESTING`
+* Placed all testing files into a separate folder, `TESTING`
 * Cleaned up `pipeline-plots` so that all data is in one place
 * Moved all the json outputs to a separate folder, though have not looked for bugs in that area
 
 When the Opentrons is back in commission, I want it to output to different CSV files -- right now I am considering a naming convention of the "Master" CSV and the "LLM" CSV.
+
+## Jun 8th
+I'm splitting up pipeline plots so that I can differentiate actual runs from the pipeline versus fabricated runs from testing files and not confuse myself.
+<img width="192" height="138" alt="image" src="https://github.com/user-attachments/assets/54f33252-f830-40f9-99cf-351058faaafd" />
+
+Also figuring out [Issue #8](https://github.com/Risho11/NIPS-pipeline/issues/7) because some of the non-existent sample tests produce graphs that distort the CV (and also because I actually physically recoil when seeing them..) through `goodData_eval()`
+
+
