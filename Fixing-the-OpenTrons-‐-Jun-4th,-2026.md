@@ -20,6 +20,7 @@ When the Opentrons is back in commission, I want it to output to different CSV f
 
 ## Jun 8th
 I'm splitting up pipeline plots so that I can differentiate actual runs from the pipeline versus fabricated runs from testing files and not confuse myself.
+
 <img width="192" height="138" alt="image" src="https://github.com/user-attachments/assets/54f33252-f830-40f9-99cf-351058faaafd" />
 
 Also figuring out [Issue #8](https://github.com/Risho11/NIPS-pipeline/issues/7) because some of the non-existent sample tests produce graphs that distort the CV (and also because I actually physically recoil when seeing them..) through `goodData_eval()`
