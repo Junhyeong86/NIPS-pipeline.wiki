@@ -23,6 +23,12 @@ I'm splitting up pipeline plots so that I can differentiate actual runs from the
 
 <img width="192" height="138" alt="image" src="https://github.com/user-attachments/assets/54f33252-f830-40f9-99cf-351058faaafd" />
 
-Also figuring out [Issue #8](https://github.com/Risho11/NIPS-pipeline/issues/8) because some of the non-existent sample tests produce graphs that distort the CV (and also because I actually physically recoil when seeing them..) through `goodData_eval()`
+Also figuring out [Issue #8](https://github.com/Risho11/NIPS-pipeline/issues/8) because some of the non-existent sample tests produce graphs that distort the CV (and also because I actually physically recoil when seeing them..) through `goodData_eval()`.
+So far:
+* Thickness is a major differentiator, it ends up being 20µm or less (sometimes negative), so I put 50 as the cutoff
+  * Though there may be edge cases where the thickness might ACTUALLY be less than 50 and still be valid, but unlikely
+* If it's not good data, it will skip over it while processing and still output the `Segmentation_rep{n}.png` file but would just have the raw data and 'no membrane detected', just so that in case it flags good data as non-existent we can see it and make changes
+<img width="625" height="456" alt="image" src="https://github.com/user-attachments/assets/0db6dedb-68ef-4367-bf9e-a9dacefa9efd" />
+
 
 
