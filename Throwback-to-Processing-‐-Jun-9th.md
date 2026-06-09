@@ -3,7 +3,8 @@ During the biweekly meeting yesterday, it was mentioned that out of the possible
 * A better elastic breakpoint calculation (it's close but not quite there)
 
 ## Multiple Elastic Breakpoint (bp1) Metrics
-During the first week of my position, I focused heavily on a single metric -- the minimum of the second derivative, an indicator flagged during a previous summer student's work. I updated the process around it and made sure the data was properly poised to reflect the intention carefully (removing data, determining when to choose the actual minimum versus to shift). It worked quite well, at least on the data I had at the time:
+During the first week of my position, I focused heavily on a single metric -- the minimum of the second derivative, an indicator flagged during a previous summer student's work. 
+I updated the process around it and made sure the data was properly poised to reflect the intention carefully (removing data, determining when to choose the actual minimum versus to shift). It worked quite well, at least on the data I had at the time:
 
 <img width="511" height="375" alt="image" src="https://github.com/user-attachments/assets/bb3d3ea2-6ee3-4204-85c5-de70802d9e8d" />
 
@@ -13,7 +14,9 @@ But running this with new tests caused a few complications (you know, the ones w
 <img width="511" height="375" alt="image" src="https://github.com/user-attachments/assets/260f4302-797b-4a96-aa5d-9debdba3180e" /> <img width="511" height="375" alt="image" src="https://github.com/user-attachments/assets/5de9ecfa-5cbd-4082-a064-a82eead71216" />
 
 
-A different approach was in order, and I wanted to utilize my initial idea of utilizing multiple methods and then meeting in the middle.
+A different approach was in order, and I wanted to utilize my initial idea of utilizing multiple methods utilizing multiple metrics and then 'meeting in the middle', so to say.
+
+> WARNING: This is going to get really rambly and technical. If whoever's reading this doesn't work in/care about curve segmentation, this entire page here may not be worth the read.
 
 ### Piecewise Regression (Mini)
 PW was an integral part of determining plateau/densification regions and their slopes, and as a tried-and-true method to make linear models I realized it was probably just an error in the parameters it was being given, but instead it may have just been scrapped entirely for the manual method. Now, I'm not undermining the manual method (after all, I spent a good portion of two weeks adding layers of complexity to it), but it is very ultra-specific and may break with outliers in the 2nd derivative or just a little bit of noise that throws it off.
