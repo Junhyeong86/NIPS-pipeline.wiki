@@ -31,4 +31,5 @@ So far:
 <img width="625" height="456" alt="image" src="https://github.com/user-attachments/assets/0db6dedb-68ef-4367-bf9e-a9dacefa9efd" />
 
 
-
+## Update - It might be the SD card?
+I'm not completely part of this since I've been grinding on [processing](https://github.com/Risho11/NIPS-pipeline/wiki/Throwback-to-Processing-%E2%80%90-Jun-9th), but we're trying to replace the SD card on the OpenTrons, the data within which I have thankfully backed up through GitHub sooo not much SHOULD be lost... however as Jae often says, every piece of equipment is a ticking time bomb, so I'm not getting my hopes up too much.
