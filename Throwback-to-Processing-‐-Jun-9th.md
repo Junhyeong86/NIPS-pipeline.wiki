@@ -30,4 +30,4 @@ Although this may end up being a time-waster, instead of going through the hassl
 
 I printed out all of the double pw results and they turn out to be more accurate than sometimes BOTH the single pw and drop methods (yes I'm officially calling it the drop method I don't like typing manual method because it's not manual that's very misleading)
 
-ALSO, [Good Fit Eval](https://github.com/Risho11/NIPS-pipeline/wiki/Good-Fit-Evaluation-Glowup/)
+ALSO, [Good Fit Eval](https://github.com/Risho11/NIPS-pipeline/wiki/Good-Fit-Evaluation-Glowup/)! Check it out!
