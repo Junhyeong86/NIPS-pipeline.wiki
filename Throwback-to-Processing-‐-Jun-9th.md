@@ -24,3 +24,10 @@ PW was an integral part of determining plateau/densification regions and their s
 Because I made functions for each step of the process earlier, scrapping a month's worth of work and replacing it with the absolute simplest thing I could think of was a lot easier to implement.
 
 Turns out when you use piecewise regression up until a specific strain (that may need to be dynamic instead of a fixed number, but nonetheless a strain that represents two clear-ish linear regions) with one breakpoint, the algorithm points it out pretty well. There are some cases where it doesn't do the best job compared to the manual method, so that's where the meeting in the middle portion of this comes up. Definitely inspired by Improved Euler's Method in the philosophy of this approach, that sometimes playing it safe and going in the middle, despite not being as accurate as choosing one method SOME of the time, will end up being right more consistently. Though I definitely want to try with more methods to find bp1 rather than the convoluted `net_height_drop` calculation (which I really don't think I could explain here, it was purely from observations and random trial and error in shifting bp1 slightly to the right in hyper-specific conditions) and just letting an algorithm do it and assume its always correct.
+
+## Jun 10th - Double PW
+Although this may end up being a time-waster, instead of going through the hassle of figuring out the PERFECT region in which you can reliably generate two lines using piecewise regression on the first try, you could just constrain the regression to operate based on the point initially chosen. Because usually it gets close, but other parts of the graph could mess it up, and just refines the checkpoint.
+
+I printed out all of the double pw results and they turn out to be more accurate than sometimes BOTH the single pw and drop methods (yes I'm officially calling it the drop method I don't like typing manual method because it's not manual that's very misleading)
+
+ALSO, [Good Fit Eval](https://github.com/Risho11/NIPS-pipeline/wiki/Good-Fit-Evaluation-Glowup/)
