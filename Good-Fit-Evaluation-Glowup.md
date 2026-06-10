@@ -8,8 +8,10 @@ By the way, in the code these are individually weighted using `w`, because some 
 > Like right now we don't *need* a good fit heuristic to be perfect because, at least in terms of what's being sent to the LLM, _curve segmentation isn't even a variable_. Everything sent to the LLM comes straight from the GAM. But as we make the prompt more intricate and the outputs of data processing more nuanced and more reflective of the true issue at hand, it'll be a lot less chaotic than trying to build off of a system built specifically for today's needs. I didn't *need* to separate the huge glob that was `interpretData` into separate functions and almost break the code, but I did and it helped now, weeks later, where I'm experimenting with new methods and graph differences. I didn't *need* to create this wiki, but maybe some undergrad like me working on something similar years in the future stumbles across my daily rants and finds some value in it, whether as an onboarding tool or just to feel less alone and lost building off of work they'd never touched. Having some foundation, something iterable, something that can grow and evolve rather than be scrapped and replaced, something that can adapt to major overhauls, a framework that can provide immense value in multiple contexts; despite it taking longer to make, it will not only make things easier to follow but also turn the project into an intricately woven system that fosters a sense of being in this together.
 
 Oh yeah, that's another thing -- I get really philosophical about my work sometimes... (also my writing style genuinely sounds like AI but it's just my inner Spoken Word geek surfacing I swear) 
+
 Okay, back to the glow-up!
 
+[TO BE UPDATED - I should do something a bit more short-term oriented after all this]
 
 
 
