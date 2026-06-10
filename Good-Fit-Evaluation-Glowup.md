@@ -1,1 +1,16 @@
-s
+# JUNE 10TH REVAMP
+I've been meaning to touch on the weird goodFit eval for a while now, and have wanted to make it dependent on a score rather than a binary and then DETERMINE the binary from a score!
+
+I also wanted to actually have this heuristic rooted in the actual graph and least squared error (again, something I've been meaning to look at since Week 1) so that bad fits are actually flagged AS bad fits.
+
+By the way, in the code these are individually weighted using `w`, because some aspects of the fit are generally more important than others -- for example, the elastic modulus and yield strength, which at some point WAS the major goal of the LLM to optimize, meaning the rest of the data is sitting there doing pretty much nothing with regards to the whole pipeline. Right now [it's not](https://github.com/Risho11/NIPS-pipeline/issues/7), but for now I've completed the major goal i had in mind: to set a _foundation_ for a possible system that can stay dormant until needed, but _at least it's there_. That's sort of the philosophy I have with this GitHub repo, with sustainability of the project in mind (which is all you really *can* do sometimes when the [OpenTrons breaks down in the middle of testing the _last bottleneck_ of integration](https://github.com/Risho11/NIPS-pipeline/wiki/Fixing-the-OpenTrons-%E2%80%90-Jun-4th,-2026)) but it just comes down to building something that can sustain operations larger than what we originally had in mind.
+
+> Like right now we don't *need* a good fit heuristic to be perfect because, at least in terms of what's being sent to the LLM, _curve segmentation isn't even a variable_. Everything sent to the LLM comes straight from the GAM. But as we make the prompt more intricate and the outputs of data processing more nuanced and more reflective of the true issue at hand, it'll be a lot less chaotic than trying to build off of a system built specifically for today's needs. I didn't *need* to separate the huge glob that was `interpretData` into separate functions and almost break the code, but I did and it helped now, weeks later, where I'm experimenting with new methods and graph differences. I didn't *need* to create this wiki, but maybe some undergrad like me working on something similar years in the future stumbles across this wiki and finds some value in it, whether as an onboarding tool or just to feel less alone and lost in their project building off of work they'd never laid eyes on. Having some foundation, something iterable, something that can grow and evolve rather than be scrapped and replaced, something that can adapt to major overhauls and make work easier, a framework that can provide immense value to everyone involved in almost every possibility, despite it taking longer to make, it will not only make things more structured and easier to follow but also more unified and sacred.
+
+Oh yeah, that's another thing -- I get really philosophical about my work sometimes... (also my writing style genuinely sounds like AI but it's just my inner Spoken Word geek surfacing I swear) 
+Okay, back to the glow-up!
+
+
+
+
+
