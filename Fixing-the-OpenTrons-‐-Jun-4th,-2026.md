@@ -33,3 +33,6 @@ So far:
 
 ## Update - It might be the SD card?
 I'm not completely part of this since I've been grinding on [processing](https://github.com/Risho11/NIPS-pipeline/wiki/Throwback-to-Processing-%E2%80%90-Jun-9th), but we're trying to replace the SD card on the OpenTrons, the data within which I have thankfully backed up through GitHub sooo not much SHOULD be lost... however as Jae often says, every piece of equipment is a ticking time bomb, so I'm not getting my hopes up too much.
+
+## Update - ITS WORKING (as of June 10th)
+Let's test the opentrons and hope for the best!! I made a LOT of [data evaluation changes](https://github.com/Risho11/NIPS-pipeline/pull/9) but the workflow seems promising
