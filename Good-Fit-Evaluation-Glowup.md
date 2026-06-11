@@ -13,6 +13,12 @@ Okay, back to the glow-up!
 
 [TO BE UPDATED - I should do something a bit more short-term oriented after all this]
 
+## June 11 - This turned out to be more important than I thought
+Today I needed to make a whole thing where bad data (good fit score under 70) removed it from the CV and average but also kept it so that we have two separate CV plots, with two separate rows in the LLM CSV:
+
+<img width="674" height="369" alt="Screenshot 2026-06-11 at 2 43 40 PM" src="https://github.com/user-attachments/assets/16e8ea28-4776-4d06-883f-7c6bbd29e9fc" />
+
+
 
 
 
