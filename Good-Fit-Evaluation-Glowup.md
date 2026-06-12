@@ -18,6 +18,7 @@ Today I needed to make a whole thing where bad data (good fit score under 70) re
 
 <img width="674" height="369" alt="Screenshot 2026-06-11 at 2 43 40 PM" src="https://github.com/user-attachments/assets/16e8ea28-4776-4d06-883f-7c6bbd29e9fc" />
 
+However, it turns out we didn't want to have two separate data points fed to the LLM, so now there are THREE CSV files being appended to. One with the reps, one with aggregated data from before and after discard, and one for the LLM (even though the last two are the same save for having only *one* of the condition rows be promoted in the event that any error occurs.
 
 
 
