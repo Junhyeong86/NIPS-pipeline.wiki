@@ -11,7 +11,24 @@ Oh yeah, that's another thing -- I get really philosophical about my work someti
 
 Okay, back to the glow-up!
 
-[TO BE UPDATED - I should do something a bit more short-term oriented after all this]
+The actual scoring criteria is meant to *reflect* the dynamic nature of project needs and different parameters that we deem important to send to the LLM. Right now most of this focuses on the **elastic region** based off of my conversations with Hongchen. 
+
+Scoring Criteria
+* **elastic_r2 (/30))**: Tests least squared error on the elastic fit against the GAM spline. Important to determine quality of rest of fit and is most likely to become vital information to the LLM at some point in the future.
+* **plateau_r2_start (/15))**: Tests least squared error for the first 40% of the plateau fit against the GAM spline. This is so that the linear region just after elastic peak is preserved, which is more important than a true least squared error fit.
+* **densification_r2 (/15))**: Tests least squared error on the densification fit agains the GAM spline.
+* **yield_accuracy (/25))**: Evaluates the accuracy of the *elastic peak* -- a good R^2 doesn't guarantee that the supposed yield strength extends far beyond the true linear region with the fit.
+* **junction_continuity (/15)**: The spacing between lines. Should be improved as processing pipeline is developed, but often a big gap indicates bad data or a bad estimation of elastic peak on the fit.
+
+The above is directly related to the fit. Below this may be a data issue to be flagged later, but for now this is all grouped into one function and hopefully a failure big enough in the data is enough to trigger the appropriate penalty and disqualify it.
+
+Penalties
+* **plateau_r2_full_penalty**:
+* **elastic_modulus_penalty**:
+
+Catastophic (points more to a data issue than fit)
+* **slope_vs_modulus**: If plateau slope is 
+
 
 ## June 11 - This turned out to be more important than I thought
 Today I needed to make a whole thing where bad data (good fit score under 70) removed it from the CV and average but also kept it so that we have two separate CV plots, with two separate rows in the LLM CSV:
