@@ -1,3 +1,0 @@
-The SD card being replaced and the hardware code not being completely up to date required almost a full day to restore the data, libraries, installs, and functions, even though the OpenTrons was working. With that in mind, I would like to have a sort of backup system so that in an event like this we don't lose our data.
-
-With all the fixes and the improvement to the CI pipeline (including a more layered approach to prerequisites for `run-tests` to save time and a separate `csv-tests` job), let's see if we can campaign today!
