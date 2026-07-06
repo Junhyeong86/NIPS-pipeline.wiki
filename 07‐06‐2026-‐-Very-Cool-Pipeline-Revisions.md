@@ -1,0 +1,5 @@
+Hongchen and I finished reviewing the webpage and all of the data points with minor fixes in evaluation (also i gotta figure out that tail region thing...) but a lot of new ideas came up and they are all SO COOL!
+
+Fitting the average curve(s) is great for actively getting more information, and SENDING THE MEMBRANE PHOTOS. I ACTUALLY FORGOT ABOUT THOSE. So we can describe what the image *should* look like, route that back to the respective fits (that could/should? also be sent to the LLM) and add some context.
+
+I need to look at a way to track humidity, Hongchen described a web API or something on the internet which, again, more information the better, but right now I'm focusing on the average cure fitting as it's just a matter of connecting two puzzle pieces together with the fitting function and the CV function, and maybe *slightly* modifying said pieces to make them fit together. Add some clay.
