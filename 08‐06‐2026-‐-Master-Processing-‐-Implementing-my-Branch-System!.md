@@ -1,1 +1,17 @@
-[update]
+This following slide is presented by my literal blood, sweat and tears: 
+
+<img width="2684" height="1656" alt="3C910461-E9A6-432A-8C06-94AC8EFF51A0" src="https://github.com/user-attachments/assets/4e011164-4922-44f1-bcb1-89a32f7b4066" />
+
+(yes, I *know* there was literally no need to do this, let alone spend 3 hours in one sitting on it... but I like making things look nice *and* I like piling unnecessary work on myself for the heck of it!)
+
+Anyway, this is my new processing system, since the compression tester broke and with Ang's introduction into the project (I really need to add him to this repo), along with Jae's goal of processing consisting of multi-axis testing, I realized that it would really align with all of these goals and the larger scope of the project to have a modular system that allows for a 'plug-and-play'-style configuration (Ang used this term first when introducing his project, and its so good that I'm stealing it and using it forever).
+
+I find it kind of ironic that my entire job description was to just work on curve segmentation, and thats the part of all this I spent the least on (in part because the compression tester broke). It really got me thinking about the mechanics of the SDL and the high-level idea of testing and characterizing membranes autonomously. Right now our caveat is that we just don't have the budget and space for new hardware, but at the software level having something that can technically be ready for a large-scale, thorough testing process would set the overall system up for a lot more opportunities. I wouldn't say this system *is* that, yet, but it's a starting point, and it should be easy to build off of. 
+
+So there are two types of branches: performance and quality branches. These were derived by Hongchen's goals on how information is sent to the LLM, and a lot of the tests that you *could* do on a membrane falls into either pure, non-mechanical analysis (quality) and tests for data extraction (performance). The performance affects the outcome string that's appended onto the initial report (depending on the `MECH_PROP_SCHEMA` settings and what you want to send to the LLM), and the quality branches affect the `quality_report` -- observations sent directly to the LLM. So these are *two separate data streams*, that flow into the active learning component labeled as two separate data streams. If one of them is turned off because, say, the machine failed (and yes, deciding to run it or not is literally just changing the boolean vars in `master_processing.py`'s `BRANCH_CONFIG`), it'll have other tests to populate the data streams. If ALL of one type branches are turned off, it'll just return empty. 
+
+This isn't consolidated with hardware *yet*, but having certain run types correspond with the main 'config' in Master Processing would really bring everything together in one place. I don't think I'll be able to get to that, though; the compression tester is up and running and hopefully will be for a while. 
+
+Because every test is in its own little box, no matter how drastically they change, as long as the information flowing in and the data flowing out is sound, nothing will break. They're all meant to be in *different files* (Python imports are SICK), and that's how you can just connect or disconnect it without consequence.
+
+I think I'm done yapping about this bit, and it probably won't be used in a long while, but it's just a thing sitting there if people need it! 
