@@ -1,4 +1,4 @@
-This following slide is presented by my literal blood, sweat and tears: 
+The following slide is presented by my literal blood, sweat and tears: 
 
 <img width="850" height="590" alt="image" src="https://github.com/user-attachments/assets/09be95c1-a35e-4ea4-a036-3890868eff3f" />
 
