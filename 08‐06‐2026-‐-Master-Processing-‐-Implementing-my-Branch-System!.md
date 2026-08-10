@@ -1,6 +1,6 @@
 This following slide is presented by my literal blood, sweat and tears: 
 
-<img width="2684" height="1656" alt="3C910461-E9A6-432A-8C06-94AC8EFF51A0" src="https://github.com/user-attachments/assets/4e011164-4922-44f1-bcb1-89a32f7b4066" />
+<img width="600" height="395" alt="image" src="https://github.com/user-attachments/assets/09be95c1-a35e-4ea4-a036-3890868eff3f" />
 
 (yes, I *know* there was literally no need to do this, let alone spend 3 hours in one sitting on it... but I like making things look nice *and* I like piling unnecessary work on myself for the heck of it!)
 
